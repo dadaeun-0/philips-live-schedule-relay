@@ -369,15 +369,55 @@
       "seq": 46
     },
     {
+      "date": "12월 8일",
+      "day": "화",
+      "time": "19:00",
+      "bu": "MG",
+      "code": "2116155",
+      "seq": 47
+    },
+    {
+      "date": "12월 10일",
+      "day": "목",
+      "time": "20:00",
+      "bu": "MG",
+      "code": "2116158",
+      "seq": 48
+    },
+    {
+      "date": "12월 13일",
+      "day": "일",
+      "time": "20:00",
+      "bu": "MG",
+      "code": "2116159",
+      "seq": 49
+    },
+    {
+      "date": "12월 15일",
+      "day": "화",
+      "time": "20:00",
+      "bu": "MG",
+      "code": "2116161",
+      "seq": 50
+    },
+    {
+      "date": "12월 17일",
+      "day": "목",
+      "time": "20:00",
+      "bu": "MG",
+      "code": "2116163",
+      "seq": 51
+    },
+    {
       "date": "12월 30일",
       "day": "수",
       "time": "20:00",
       "bu": "MG",
       "code": "2111330",
-      "seq": 47
+      "seq": 52
     }
   ],
-  "checkedAt": "2026-11-29T16:00:27+09:00",
+  "checkedAt": "2026-11-30T10:00:25+09:00",
   "source": "brand.naver.com/{philips,sonicare,philipssleepcare}/lives (via r.jina.ai)",
-  "fingerprint": "f509c2447159f197"
+  "fingerprint": "169be8d5828cde96"
 }
